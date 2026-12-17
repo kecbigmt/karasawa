@@ -4,7 +4,9 @@
 
 # Karasawa
 
-Karasawa is a low-profile keycap set for column-staggered split keyboards. The key tops rise as you reach away from the home row. Where one finger moves between two columns, the inner edges dip to let it slide across.
+Karasawa is a low-profile keycap set designed for column-staggered layouts.
+
+Our goal was to find the shape that best follows the natural movement of your fingers. The key tops rise where your fingers reach forward or curl back, and the inner edges dip where you slide between columns.
 
 **Prototype designed for compatibility with Cornix LP.**
 
