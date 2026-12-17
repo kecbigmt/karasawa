@@ -4,6 +4,8 @@
 
 # Karasawa
 
+**[v0.1.0](https://github.com/kecbigmt/karasawa/releases/tag/v0.1.0)** · Pre-release · [Download ZIP](https://github.com/kecbigmt/karasawa/releases/download/v0.1.0/karasawa-v0.1.0.zip)
+
 Karasawa is a low-profile keycap set designed for column-staggered layouts.
 
 Our goal was to find the shape that best follows the natural movement of your fingers. The key tops rise where your fingers reach forward or curl back, and the inner edges dip where you slide between columns.

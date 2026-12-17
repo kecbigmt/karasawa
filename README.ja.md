@@ -4,6 +4,8 @@
 
 # Karasawa
 
+**[v0.1.0](https://github.com/kecbigmt/karasawa/releases/tag/v0.1.0)** · Pre-release · [ZIPをダウンロード](https://github.com/kecbigmt/karasawa/releases/download/v0.1.0/karasawa-v0.1.0.zip)
+
 Karasawa は、カラムスタッガード配列のために設計したロープロファイルキーキャップです。
 
 指の動きにもっとも自然にフィットする形を追求しました。指を伸ばしたり曲げたりした先では天面を高くし、隣の列へ指を滑らせるところではキーの縁を低くしています。
