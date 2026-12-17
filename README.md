@@ -63,6 +63,8 @@ Time and material estimates come from Bambu Studio 02.09.02.65. Traditional time
 
 ### Print settings
 
+Karasawa is still a prototype. Print results and switch fit may vary depending on your printer, material, and settings. We recommend printing FirstPair before committing to a full set.
+
 | Setting | 3MF projects |
 |---|---|
 | Printer / nozzle | Bambu Lab A1 (FDM) / 0.2 mm |
