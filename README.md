@@ -1,0 +1,101 @@
+![Karasawa — contour map of the 24 left-hand keycaps.](karasawa.png)
+
+[日本語で読む](README.ja.md) · [3D preview](preview.html) · [STL files](stl/) · [CC BY-NC 4.0](LICENSE)
+
+# Karasawa
+
+Karasawa is a low-profile keycap set for column-staggered split keyboards. The key tops rise as you reach away from the home row. Where one finger moves between two columns, the inner edges dip to let it slide across.
+
+**Prototype designed for compatibility with Cornix LP.**
+
+## Profiles
+
+Each row puts the high point of the keycap in a different place along the path of your finger.
+
+![Side profiles and center heights of the four Spread caps. Normal measures 5.00 mm, Tilted 5.68 mm, Thumb 5.93 mm and Crest 7.13 mm.](shapes.png)
+
+| Profile | Position | Front-to-back shape |
+|---|---|---|
+| Normal | Home row | Nearly level along the center. F and J use Normal Homing, which adds a raised bar. |
+| Tilted | Top and bottom letter rows | The slope gets steeper away from the home row. Rotate the bottom row 180°. |
+| Thumb | Thumb keys | Starts lower than Tilted and rises at a nearly constant slope from the middle to the back. |
+| Crest | Bottom modifiers and arrow keys | A ridge just before the back edge lets you press the key without using your fingertips or moving your hand out of its home position. |
+
+## Variants
+
+The variant determines which side edges stay raised. Where one finger covers two columns, only the outer edges rise.
+
+![Normal caps and their cross sections. Spread has two raised edges. Verso has a raised left edge and Recto a raised right edge, so their flat sides meet in the middle.](variants.png)
+
+**Spread** has two raised edges and forms a hollow of its own. **Verso** keeps the left edge, **Recto** the right. Place them like facing pages in a book, Verso on the left and Recto on the right, so the low edges face each other.
+
+## Example layout
+
+![Left half with Tilted on the top and bottom letter rows, Normal on the home row except for Normal Homing on F, Crest on the modifiers and Thumb on the three thumb keys.](left-half.png)
+
+**Use the color to find the profile and the text under each key to find the variant.** For example, the yellow F takes [NormalHomingVerso.stl](stl/NormalHomingVerso.stl). Its neighbor G takes [NormalRecto.stl](stl/NormalRecto.stl). Colors and labels are guides only. The caps are blank.
+
+Download the [3D preview](preview.html) and open it in a browser with internet access. Drag to rotate the left half or turn on contours to follow the ridges across rows.
+
+## Files and printing
+
+We recommend **Fast** for everyday use. Both finishes feel about the same under your fingers. Choose **Fine** if you want to minimize visible layer lines for a cleaner finish.
+
+| Project | Fast (0.08 mm) | Fine (0.06 mm) |
+|---|---|---|
+| FirstPair (F and G) | [54 min · 2.49 g](FirstPair-fast.3mf) | [1 h 20 min · 2.51 g](FirstPair-fine.3mf) |
+| Karasawa (all 48 caps) | [24 h 18 min · 73.74 g](Karasawa-fast.3mf) | [35 h 27 min · 74.33 g](Karasawa-fine.3mf) |
+
+Karasawa includes **eight plates of six caps each**. Print one plate at a time. Each takes about 2 h 55 min to 3 h 19 min on Fast or 4 h 16 min to 4 h 49 min on Fine.
+
+| Left | Right | Plate |
+|---|---|---|
+| 01 | 05 | Index |
+| 02 | 06 | Middle and Ring |
+| 03 | 07 | Pinky |
+| 04 | 08 | Crest and Thumb |
+
+For smaller layouts, delete unneeded keys from the object list in Bambu Studio before slicing. Each object includes its position and part name. If you already printed FirstPair, remove `F - NormalHomingVerso` and `G - NormalRecto` from plate 01 to print just the other four caps.
+
+Time and material estimates come from Bambu Studio 02.09.02.65. Traditional timelapse is unsupported.
+
+### Print settings
+
+| Setting | 3MF projects |
+|---|---|
+| Printer / nozzle | Bambu Lab A1 (FDM) / 0.2 mm |
+| Material / plate | Bambu PLA Matte / SuperTack |
+| Supports | Automatic tree supports |
+| Fast outer wall speed / outer brim | 30 mm/s / 5 mm |
+| Fine outer wall speed / outer brim | 20 mm/s / 8 mm |
+
+For other printers, import the [STLs](stl/) in millimeters, keep their **45° print orientation** and enable tree supports. The `_rot90` suffix in FirstPair refers to rotation on the print bed.
+
+All caps have an 18 mm square base and a 1.28 mm cross slot. Print angle affects fit, so print one cap at 45° and check the fit before printing a batch. Never force a tight stem.
+
+### Parts and mounting for all 48 keys
+
+**Rotate only the bottom letter row by 180°** so the high edge faces you. The table lists the parts before rotation. For example, V uses the same TiltedRecto as T, so its raised edge ends up on the left. Face the F and J bars toward you and the raised ends of Thumb and Crest away from you.
+
+| STL | Left | Right | Total |
+|---|---|---|---:|
+| [NormalSpread](stl/NormalSpread.stl) | S, D | K, L | 4 |
+| [NormalVerso](stl/NormalVerso.stl) | Caps | H, Pipe | 3 |
+| [NormalRecto](stl/NormalRecto.stl) | A, G | Enter | 3 |
+| [NormalHomingVerso](stl/NormalHomingVerso.stl) | F | — | 1 |
+| [NormalHomingRecto](stl/NormalHomingRecto.stl) | — | J | 1 |
+| [TiltedSpread](stl/TiltedSpread.stl) | W, E, X, C | I, O, Comma, Dot | 8 |
+| [TiltedVerso](stl/TiltedVerso.stl) | Tab, R, Z, B | Y, P, M, Slash | 8 |
+| [TiltedRecto](stl/TiltedRecto.stl) | Q, T, Shift, V | U, Back, N, ↑ | 8 |
+| [ThumbSpread](stl/ThumbSpread.stl) | 3 thumbs | 3 thumbs | 6 |
+| [CrestSpread](stl/CrestSpread.stl) | Alt | ← | 2 |
+| [CrestVerso](stl/CrestVerso.stl) | Ctrl | ↓ | 2 |
+| [CrestRecto](stl/CrestRecto.stl) | Win | → | 2 |
+
+## Feedback
+
+If you print a set, please share your printer, nozzle, filament and stem fit in GitHub Issues. Which keys felt easiest to reach? Where did your finger catch an edge?
+
+## License
+
+Karasawa © 2026 [kecy](https://github.com/kecbigmt). The models and preview are available under [CC BY-NC 4.0](LICENSE). Credit the creator, link to the source and license, and indicate any changes. You may order prints for personal use from a print service.
