@@ -1,6 +1,6 @@
 ![Karasawa の左手24キーを等高線で描いた鳥瞰図](karasawa.png)
 
-[English](README.md) · [3Dプレビュー](preview.html) · [STL一覧](stl/) · [CC BY-NC 4.0](LICENSE)
+[English](README.md) · [3Dプレビュー](https://kecbigmt.github.io/karasawa/preview.html) · [STL一覧](stl/) · [CC BY-NC 4.0](LICENSE)
 
 # Karasawa
 
@@ -37,7 +37,7 @@ Karasawa は、カラムスタッガード配列のために設計したロー�
 
 **キーの色はプロファイルを、キー名の下の文字はバリエーションを表しています。** 例えば、黄色の F は [NormalHomingVerso.stl](stl/NormalHomingVerso.stl)、その右の G は [NormalRecto.stl](stl/NormalRecto.stl) です。図の文字と色は配置の目印で、モデルは無刻印です。
 
-[3Dプレビュー](preview.html) をダウンロードし、インターネットに接続した状態でブラウザーで開くと、左手の配列を回転させて、段ごとの高さや等高線を確認できます。
+[3Dプレビュー](https://kecbigmt.github.io/karasawa/preview.html)では、ドラッグで左手の配列を回転できます。「等高線」をオンにすると、段ごとの高さや稜線のつながりを確認できます。
 
 ## ファイルと印刷
 

@@ -1,6 +1,6 @@
 ![Karasawa — contour map of the 24 left-hand keycaps.](karasawa.png)
 
-[日本語で読む](README.ja.md) · [3D preview](preview.html) · [STL files](stl/) · [CC BY-NC 4.0](LICENSE)
+[日本語で読む](README.ja.md) · [3D preview](https://kecbigmt.github.io/karasawa/preview.html) · [STL files](stl/) · [CC BY-NC 4.0](LICENSE)
 
 # Karasawa
 
@@ -37,7 +37,7 @@ The variant determines which side edges stay raised. Where one finger covers two
 
 **Use the color to find the profile and the text under each key to find the variant.** For example, the yellow F takes [NormalHomingVerso.stl](stl/NormalHomingVerso.stl). Its neighbor G takes [NormalRecto.stl](stl/NormalRecto.stl). Colors and labels are guides only. The caps are blank.
 
-Download the [3D preview](preview.html) and open it in a browser with internet access. Drag to rotate the left half or turn on contours to follow the ridges across rows.
+Open the [3D preview](https://kecbigmt.github.io/karasawa/preview.html) in your browser. Drag to rotate the left half or turn on contours to follow the ridges across rows.
 
 ## Files and printing
 
