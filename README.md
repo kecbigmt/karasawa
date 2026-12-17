@@ -61,21 +61,31 @@ For smaller layouts, delete unneeded keys from the object list in Bambu Studio b
 
 Time and material estimates come from Bambu Studio 02.09.02.65. Traditional timelapse is unsupported.
 
-### Print settings
-
 Karasawa is still a prototype. Print results and switch fit may vary depending on your printer, material, and settings. We recommend printing FirstPair before committing to a full set.
 
-| Setting | 3MF projects |
+### Example print setup
+
+I used the following setup and settings to print the prototypes. If you use a different printer or filament, treat these settings as a starting point and adjust them for your setup.
+
+| Item | Used for prototyping |
 |---|---|
-| Printer / nozzle | Bambu Lab A1 (FDM) / 0.2 mm |
-| Material / plate | Bambu PLA Matte / SuperTack |
-| Supports | Automatic tree supports |
-| Fast outer wall speed / outer brim | 30 mm/s / 5 mm |
-| Fine outer wall speed / outer brim | 20 mm/s / 8 mm |
+| Printer | Bambu Lab A1 |
+| Nozzle diameter | 0.2 mm |
+| Filament | Bambu Lab PLA Matte |
+| Build plate | Bambu Cool Plate SuperTack |
+
+### Example print settings
+
+| Setting | Fast | Fine |
+|---|---:|---:|
+| Layer height | 0.08 mm | 0.06 mm |
+| Outer wall speed | 30 mm/s | 20 mm/s |
+| Outer brim width | 5 mm | 8 mm |
+| Supports | Automatic tree | Automatic tree |
 
 For other printers, import the [STLs](stl/) in millimeters, keep their **45° print orientation** and enable tree supports. The `_rot90` suffix in FirstPair refers to rotation on the print bed.
 
-All caps have an 18 mm square base and a 1.28 mm cross slot. Print angle affects fit, so print one cap at 45° and check the fit before printing a batch. Never force a tight stem.
+All caps have an 18 mm square base and a 1.28 mm cross slot. Print angle affects fit. Never force a tight stem.
 
 ### Parts and mounting for all 48 keys
 
