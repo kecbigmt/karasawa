@@ -4,7 +4,7 @@
 
 # Karasawa
 
-**[v0.1.0](https://github.com/kecbigmt/karasawa/releases/tag/v0.1.0)** · Pre-release · [ZIPをダウンロード](https://github.com/kecbigmt/karasawa/releases/download/v0.1.0/karasawa-v0.1.0.zip)
+**[v0.1.0](https://github.com/kecbigmt/karasawa/tree/v0.1.0)** · Pre-release · [ZIPをダウンロード](https://github.com/kecbigmt/karasawa/archive/refs/tags/v0.1.0.zip)
 
 Karasawa は、カラムスタッガード配列のために設計したロープロファイルキーキャップです。
 
